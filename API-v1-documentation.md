@@ -1,4 +1,6 @@
 ***
+**Addons API v1** compatible with all superBAR versions beginning
+***
 ### Beginning
 **_$onStart()_** - function that runs when addon enables. Must return string to replace in the HUD format. Example:
 ```php

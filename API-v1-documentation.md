@@ -38,4 +38,4 @@ $onExecute = function($player, $var) {
 ```
 ***
 
-### [Addon blank](https://github.com/)
+### [Addon blank](https://github.com/FaigerSYS/superBAR-addons-store/blob/master/blank/API_v1.php)

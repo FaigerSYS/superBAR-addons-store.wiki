@@ -1,5 +1,5 @@
 ***
-##### [Addon blank](https://github.com/FaigerSYS/superBAR-addons-store/blob/master/blank/API_v2.php)
+##### [Addon blank](https://github.com/FaigerSYS/superBAR-addons-store/blob/master/blank/API_v2.php) | [Some complications](https://github.com/FaigerSYS/superBAR-addons-store/wiki/Some-complications)
 **Addons API v2** compatible with all superBAR versions beginning from 1.6.0
 ***
 ### Beginning

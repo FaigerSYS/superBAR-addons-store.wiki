@@ -4,7 +4,7 @@ superBAR versions that have _**Addon API v1**_ (1.5.0-1.5.2) doesn’t have chec
 if ($currentAPI === 1) {
 	########
 	# This part only to the $onStart
-	Server::getInstance()->getLogger()->warning('Addon ... doesn\'t supports Addon API v1. Please update your superBAR to latest version!')
+	Server::getInstance()->getLogger()->warning('Addon ... doesn\'t supports Addon API v1. Please update your superBAR to latest version!');
 	########
 	
 	return null;

@@ -1,4 +1,5 @@
 ***
+##### [Addon blank](https://github.com/FaigerSYS/superBAR-addons-store/blob/master/blank/API_v1.php)
 **Addons API v1** compatible with all superBAR versions beginning from 1.5.0
 ***
 ### Beginning
@@ -39,5 +40,3 @@ $onExecute = function($player, $var) {
 };
 ```
 ***
-
-### [Addon blank](https://github.com/FaigerSYS/superBAR-addons-store/blob/master/blank/API_v1.php)
